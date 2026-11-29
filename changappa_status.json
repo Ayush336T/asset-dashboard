@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-11-28T21:15:03.469892+00:00",
+  "generated_at": "2026-11-29T02:16:22.867651+00:00",
   "orgs": [
     {
       "slug": "peopleops",
       "label": "People Ops",
-      "count": 528
+      "count": 529
     },
     {
       "slug": "devrev",
       "label": "DevRev",
-      "count": 528
+      "count": 529
     }
   ],
   "tickets": [
+    {
+      "id": "ISS-400480",
+      "org": "peopleops",
+      "org_label": "People Ops",
+      "title": "New Hire Laptop: Prep and Handover (Kunal Sahu)",
+      "kind": "other",
+      "employee": "",
+      "stage": "Incomplete",
+      "created": "2026-11-29T00:00:13.588Z",
+      "lwd": "2026-12-14T00:00:00Z",
+      "url": "https://app.devrev.ai/peopleops/works/ISS-400480"
+    },
     {
       "id": "TKT-121616",
       "org": "peopleops",
