@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-02T11:07:46.407616+00:00",
+  "generated_at": "2026-12-03T13:28:44.993380+00:00",
   "orgs": [
     {
       "slug": "peopleops",
       "label": "People Ops",
-      "count": 533
+      "count": 534
     },
     {
       "slug": "devrev",
       "label": "DevRev",
-      "count": 533
+      "count": 534
     }
   ],
   "tickets": [
+    {
+      "id": "ISS-401812",
+      "org": "peopleops",
+      "org_label": "People Ops",
+      "title": "Agent Studio access for Shikhar Makhijani to create agents and workflows",
+      "kind": "other",
+      "employee": "",
+      "stage": "triage",
+      "created": "2026-12-03T12:57:18.493Z",
+      "lwd": null,
+      "url": "https://app.devrev.ai/peopleops/works/ISS-401812"
+    },
     {
       "id": "TKT-121755",
       "org": "peopleops",
